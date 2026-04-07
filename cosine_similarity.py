@@ -1,5 +1,4 @@
 """
-reddit_bot_detector.py
 ======================
 Detect inauthentic accounts on Reddit via cosine similarity of text.
 
